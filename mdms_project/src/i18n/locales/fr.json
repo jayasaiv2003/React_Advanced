@@ -1,0 +1,9 @@
+{
+  "login": "Connexion",
+  "email": "E-mail",
+  "password": "Mot de passe",
+  "forgotPassword": "Mot de passe oublié ?",
+  "rememberMe": "Se souvenir de moi",
+  "sendResetLink": "Envoyer le lien de réinitialisation",
+  "backToLogin": "Retour à la connexion"
+}
